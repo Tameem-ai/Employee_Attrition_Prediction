@@ -1,48 +1,68 @@
-# Employee_Attrition_Prediction
+# Employee Attrition Prediction
 
-The Employee Attrition Prediction project successfully demonstrates the application of data analytics, statistical analysis, machine learning and interactive data visualization to an HR business problem.
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Tameem-ai/Employee_Attrition_Prediction/blob/main/notebooks/employee_attrition_analysis.ipynb)
 
-### Key Findings
+An end-to-end HR analytics project exploring employee attrition with statistical analysis, machine learning, and interactive dashboards. The project compares Logistic Regression and Decision Tree models and presents workforce insights in standalone HTML dashboards.
 
-- Total employees analyzed: 1,470
-- Employees who left: 237
-- Employees who stayed: 1,233
-- Overall attrition rate: 16.12%
-- Employees who left generally had lower monthly incomes.
-- Age, job level, work experience and job satisfaction showed associations with employee attrition.
+## Project highlights
 
-### Machine Learning Results
+- Analyzes 1,470 employee records, including 237 employees who left.
+- Explores relationships between attrition and employee, role, compensation, and satisfaction factors.
+- Compares Logistic Regression and Decision Tree classifiers.
+- Includes precomputed model artifacts, evaluation results, predictions, and interactive dashboards.
 
-Logistic Regression was selected as the final predictive model.
+### Selected model performance
 
-- Accuracy: 86.05%
-- Precision: 61.54%
-- Recall: 34.04%
-- F1 Score: 43.84%
-- ROC-AUC: 0.8115
+| Metric | Score |
+| --- | ---: |
+| Accuracy | 86.05% |
+| Precision | 61.54% |
+| Recall | 34.04% |
+| F1 score | 43.84% |
+| ROC-AUC | 0.8115 |
 
-### Business Recommendations
+Logistic Regression is the selected model. Its relatively low recall means it misses many employees who leave; accuracy alone should not be used to judge its usefulness.
 
-- Review employee compensation and benefits.
-- Monitor excessive overtime and workload.
-- Improve employee engagement and job satisfaction.
-- Provide career development and promotion opportunities.
-- Use aggregate workforce analytics to support retention initiatives.
+## Repository layout
 
-### Limitations
+```text
+.
+├── data/
+│   ├── raw/                 # Original employee attrition dataset
+│   └── processed/           # Cleaned dataset
+├── models/                  # Serialized Logistic Regression and Decision Tree models
+├── notebooks/               # End-to-end analysis notebook
+├── reports/
+│   ├── dashboards/          # Standalone interactive HTML dashboards
+│   ├── metrics/             # Statistical summaries and model evaluation
+│   └── predictions/         # Model prediction exports
+├── .gitignore
+├── README.md
+└── requirements.txt
+```
 
-The dataset is imbalanced, and the selected model has relatively low recall. Therefore, it may fail to identify many employees who leave. The observed relationships do not establish causation.
+## Dashboards
 
-The model is an educational prototype and should not be used independently to make employment decisions.
+Open any dashboard in a web browser:
 
-### Future Enhancements
+- [Combined employee attrition dashboard](reports/dashboards/employee_attrition_dashboard.html)
+- [HR analytics dashboard](reports/dashboards/hr_analytics_dashboard.html)
+- [Model performance dashboard](reports/dashboards/model_performance_dashboard.html)
 
-- Explore Random Forest and XGBoost.
-- Improve recall through threshold optimization.
-- Evaluate additional class imbalance techniques.
-- Conduct model fairness and bias assessments.
-- Validate the model using independent workforce data.
+## Run the analysis
 
-### Final Conclusion
+The notebook uses Google Colab's upload and download helpers.
 
-This project demonstrates an end-to-end data science workflow, from raw data preparation to predictive modeling and interactive dashboard development.
+1. Open [`employee_attrition_analysis.ipynb`](notebooks/employee_attrition_analysis.ipynb) in Google Colab using the badge above.
+2. Upload [`ibm_hr_employee_attrition.csv`](data/raw/ibm_hr_employee_attrition.csv) when prompted.
+3. Run the notebook cells from top to bottom.
+
+The notebook writes cleaned data to `data/processed/`, model files to `models/`, evaluation tables and predictions to `reports/`, and exported dashboards to `reports/dashboards/`.
+
+The dependencies and versions used by the notebook are listed in [`requirements.txt`](requirements.txt).
+
+## Data and responsible use
+
+The repository includes the [IBM HR Analytics Employee Attrition dataset](data/raw/ibm_hr_employee_attrition.csv) and its [cleaned version](data/processed/employee_attrition_cleaned.csv). The observations are suitable for educational analysis, not for making decisions about real employees.
+
+This is an educational prototype, not a validated employment decision system. The dataset is imbalanced, model recall is limited, and observed associations do not establish causation. The data and approach may encode bias; assess fairness and validate on appropriate independent data before any real-world use.
