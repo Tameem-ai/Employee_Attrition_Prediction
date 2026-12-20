@@ -1,0 +1,52 @@
+Feature,Importance
+TotalWorkingYears,0.24152079981884103
+OverTime_Yes,0.1289553616903866
+DailyRate,0.12024474314473173
+MonthlyIncome,0.10202733600801259
+Age,0.0918278416077153
+MaritalStatus_Single,0.06044745719427945
+JobRole_Research Scientist,0.05287611986236148
+YearsInCurrentRole,0.035582779459932753
+OverTime_No,0.027126636576513437
+EnvironmentSatisfaction,0.025757102263689616
+WorkLifeBalance,0.02424160682953503
+HourlyRate,0.02413008951282883
+EducationField_Medical,0.022643586929048123
+YearsSinceLastPromotion,0.02031116574149554
+NumCompaniesWorked,0.018452572252469043
+MonthlyRate,0.002075662135162749
+DistanceFromHome,0.0017791389729966453
+JobLevel,0.0
+JobInvolvement,0.0
+TrainingTimesLastYear,0.0
+StockOptionLevel,0.0
+PerformanceRating,0.0
+RelationshipSatisfaction,0.0
+PercentSalaryHike,0.0
+Education,0.0
+JobSatisfaction,0.0
+YearsAtCompany,0.0
+Department_Human Resources,0.0
+Department_Research & Development,0.0
+EducationField_Human Resources,0.0
+Department_Sales,0.0
+BusinessTravel_Non-Travel,0.0
+BusinessTravel_Travel_Frequently,0.0
+BusinessTravel_Travel_Rarely,0.0
+YearsWithCurrManager,0.0
+EducationField_Technical Degree,0.0
+EducationField_Other,0.0
+EducationField_Marketing,0.0
+EducationField_Life Sciences,0.0
+Gender_Female,0.0
+Gender_Male,0.0
+JobRole_Healthcare Representative,0.0
+JobRole_Human Resources,0.0
+JobRole_Research Director,0.0
+JobRole_Manufacturing Director,0.0
+JobRole_Manager,0.0
+JobRole_Laboratory Technician,0.0
+MaritalStatus_Divorced,0.0
+JobRole_Sales Representative,0.0
+JobRole_Sales Executive,0.0
+MaritalStatus_Married,0.0
